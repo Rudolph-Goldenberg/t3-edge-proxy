@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: t3-rudolph
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.mjs
+    healthCheckPath: /_proxy_health
